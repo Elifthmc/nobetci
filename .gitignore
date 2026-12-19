@@ -1,0 +1,45 @@
+# ===== GİZLİ BİLGİLER — ASLA COMMIT ETME =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+# Wazuh kurulumunun ürettiği şifre dosyaları
+wazuh-install-files.tar
+wazuh-passwords.txt
+*passwords*.txt
+
+# ===== Ham veri ve loglar (kişisel/hassas veri içerebilir) =====
+data/*
+!data/samples/
+data/samples/*
+!data/samples/.gitkeep
+!data/samples/*.anon.json
+*.log
+*.evtx
+*.pcap
+
+# ===== Büyük dosyalar =====
+*.iso
+*.ova
+*.vmdk
+*.tar
+*.zip
+*.gguf
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== Editör / işletim sistemi =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
