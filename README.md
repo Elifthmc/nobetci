@@ -87,6 +87,4 @@ See [LICENSE](LICENSE).
 
 **NÖBETÇİ**, SOC analistlerinin alarm yükünü azaltmak için geliştirilen, kurum içinde çalışan bir yapay zekâ asistanıdır. SIEM'den gelen her alarmı tehdit istihbaratıyla zenginleştirir, MITRE ATT&CK'e eşler, açıklanabilir bir risk skoru verir ve yerel bir dil modeliyle Türkçe olay özeti üretir. Özetteki her iddia ham log alanına bağlanır ve otomatik doğrulamadan geçer. Kişisel veriler modele ulaşmadan maskelenir; veri kurum dışına çıkmaz.
 
-Proje, Turkcell *Yarının Teknoloji Liderleri 2027* yarışmasına **Siber Güvenlik ve Dijital Güven** temasında aday olarak geliştirilmektedir.
-
 **Geliştirici:** [Elif Tohumcu] · [linkedin.com/in/elif-tohumcu]

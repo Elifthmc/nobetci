@@ -43,3 +43,6 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ===== Kişisel yerel ayarlar =====
+.claude/settings.local.json
