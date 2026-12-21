@@ -1,4 +1,4 @@
-# NÖBETÇİ 🛡️
+# NÖBETÇİ 
 
 **Evidence-grounded, on-premise AI assistant for SOC alert triage**
 *Kanıta dayalı, kurum içinde çalışan yapay zekâ destekli SOC alarm önceliklendirme asistanı* — [Türkçe özet aşağıda](#türkçe-özet)
